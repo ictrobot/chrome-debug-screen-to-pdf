@@ -1,0 +1,88 @@
+:root {
+  color-scheme: light;
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #f9f6f0, #f1eee7);
+  color: #2b2b2b;
+}
+
+.card {
+  width: 260px;
+  padding: 16px;
+  display: grid;
+  gap: 10px;
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+  font-size: 12px;
+  color: #4b4b4b;
+}
+
+.field select,
+.field input {
+  font-size: 13px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  border: 1px solid #c9c4bc;
+  background: #fff;
+}
+
+.field select:disabled,
+.field input:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  background: #f3f1ec;
+}
+
+.busy {
+  cursor: progress;
+}
+
+.checkbox {
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 8px;
+}
+
+.checkbox input {
+  margin: 0;
+}
+
+h1 {
+  font-size: 18px;
+  margin: 0;
+}
+
+.primary {
+  border: none;
+  padding: 10px 12px;
+  background: #2b2b2b;
+  color: #fff;
+  font-size: 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.status {
+  min-height: 16px;
+  font-size: 12px;
+  margin: 0;
+}
+
+.status.error {
+  color: #8d1c1c;
+}
+
+.status.success {
+  color: #0f6c3f;
+}

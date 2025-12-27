@@ -1,0 +1,43 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Screen to PDF</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="card">
+      <h1>Screen to PDF</h1>
+      <label class="field checkbox">
+        <input id="singlePage" type="checkbox" />
+        <span>Single page (fit full page)</span>
+      </label>
+      <label class="field">
+        <span id="pageSizeLabel">Page size</span>
+        <select id="pageSize">
+          <option value="css">Use page CSS</option>
+          <option value="a4-portrait">A4 Portrait (21.0 × 29.7 cm)</option>
+          <option value="a4-landscape">A4 Landscape (29.7 × 21.0 cm)</option>
+          <option value="a3-portrait">A3 Portrait (29.7 × 42.0 cm)</option>
+          <option value="a3-landscape">A3 Landscape (42.0 × 29.7 cm)</option>
+          <option value="a5-portrait">A5 Portrait (14.8 × 21.0 cm)</option>
+          <option value="a5-landscape">A5 Landscape (21.0 × 14.8 cm)</option>
+          <option value="letter-portrait">Letter Portrait (21.6 × 27.9 cm)</option>
+          <option value="letter-landscape">Letter Landscape (27.9 × 21.6 cm)</option>
+          <option value="legal-portrait">Legal Portrait (21.6 × 35.6 cm)</option>
+          <option value="legal-landscape">Legal Landscape (35.6 × 21.6 cm)</option>
+          <option value="tabloid-portrait">Tabloid Portrait (27.9 × 43.2 cm)</option>
+          <option value="tabloid-landscape">Tabloid Landscape (43.2 × 27.9 cm)</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>Scale</span>
+        <input id="scale" type="number" min="0.1" max="2" step="0.05" value="1" />
+      </label>
+      <button id="save" class="primary">Choose file and save</button>
+      <p id="status" class="status" role="status"></p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
